@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="1">
+    <title>Document</title>
+</head>
+<body>
+     <nav>
+        <ul>
+            <li><a  href="Accueil.html">Accueil</a></li>
+            <li><a  href="Contact.html">Contact</a></li>
+            <li> <a href="Services.html">Services</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <section>
+    <form action="/traitement.http" method="post" enctype="multipart/form-data" novalidate>
+        <fieldset>
+            <legend>Inscription</legend>
+            <div>
+                <label for="Nom">Nom</label>
+                <input type="text" id="Nom" name="Nom" placeholder="Foulen " required>
+                </div>
+                <div><br><label for="Prénom">Prénom</label>
+                <input type="text" id="Prénom" name="Prénom" placeholder="ben foulen" required>
+            </div>
+            <br><div>
+                <label for="email">adresse email</label>
+                <input type="email" id="email" name="email" placeholder="....@gmail.com" required>
+            </div>
+            <br><div>
+                <label for="Numero_de_mobile">Numero de mobile</label>
+                <input type="tel" id="Numero_de_mobile" name="Numero_de_mobile" placeholder="20000000" required>
+            </div>
+            <br><div>
+                <label for="age">Age</label>
+                <input type="date" id="age" name="age" required>
+            </div>
+            <br><div>
+                <label>Sexe</label>
+                <br><input type="radio" id="Homme" name="sexe" value="Homme">
+                 <label for="Homme">Homme</label>
+                <br><input type="radio" id="Femme" name="sexe" value="Femme">
+                <label for="Femme">Femme</label>
+            </div>
+            <br><div>
+                <label >Les types des sports :</label>
+                <br> <input type="checkbox" id="sport-Muscilation" name="sport" value="Muscilation">
+                <label for="sport-Muscilation">Muscilation</label>
+                <br><input type="checkbox" id="sport_Muay_Thai" name="sport" value="Muay Thai">
+                <label for="sport_Muay_Thai">Muay Thai</label>
+                <br><input type="checkbox" id="sport-Taikwendo" name="sport" value="Taikwendo">
+                <label for="sport-Taikwendo">Taikwendo</label>
+            </div>
+            <br><div>
+                <label for="Les_seccursales">Les seccursales :</label>
+                <select id="Les_seccursales" name="Les seccursales">
+                    <option value="Sfax">Sfax</option>
+                    <option value="Sfax">Ariana</option>
+                    <option value="Sfax">Skhira</option>
+                    <option value="Sfax">Gabes</option>
+                </select>
+            </div>
+            <br><div>
+                <label for="fichier">photo de profil :</label>
+                <input type="file" id="fichier" name="fichier">
+            </div>
+            <div>
+                <input type="hidden" name="token" value="abc123xyz">
+            </div>
+            <br><div>
+                <input type="submit" value="Envoyer">
+                <input type="reset" value="Réinitialiser">
+                <input type="button" value="Cliquez-moi">
+            </div>
+        </fieldset>
+
+    </form>
+    </section>
+</body>
+</html>
